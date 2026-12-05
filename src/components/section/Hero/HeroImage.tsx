@@ -1,7 +1,7 @@
 export function HeroImage() {
-    return (
-        <div
-            className="
+  return (
+    <div
+      className="
                 mx-auto
                 mt-16
                 flex
@@ -15,8 +15,8 @@ export function HeroImage() {
                 bg-zinc-900
                 text-7xl
             "
-        >
-            👨‍💻
-        </div>
-    );
+    >
+      👨‍💻
+    </div>
+  );
 }

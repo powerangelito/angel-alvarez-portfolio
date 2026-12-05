@@ -1,1 +1,1 @@
-export { ArchitectureDiagram } from "./ArchitectureDiagram";
+export { ArchitectureDiagram } from './ArchitectureDiagram';

@@ -34,35 +34,17 @@ export const skillCategories: SkillCategory[] = [
   },
   {
     title: 'Bases de datos',
-    description:
-      'Diseño, consulta e integración con diferentes motores de datos.',
-    skills: [
-      { name: 'SQL Server' },
-      { name: 'PostgreSQL' },
-      { name: 'MongoDB' },
-      { name: 'Supabase' },
-    ],
+    description: 'Diseño, consulta e integración con diferentes motores de datos.',
+    skills: [{ name: 'SQL Server' }, { name: 'PostgreSQL' }, { name: 'MongoDB' }, { name: 'Supabase' }],
   },
   {
     title: 'DevOps & Cloud',
     description: 'Construcción, despliegue y automatización de aplicaciones.',
-    skills: [
-      { name: 'Docker' },
-      { name: 'GitHub Actions' },
-      { name: 'Railway' },
-      { name: 'CI/CD' },
-    ],
+    skills: [{ name: 'Docker' }, { name: 'GitHub Actions' }, { name: 'Railway' }, { name: 'CI/CD' }],
   },
   {
     title: 'Herramientas',
-    description:
-      'Herramientas utilizadas durante el desarrollo y mantenimiento.',
-    skills: [
-      { name: 'Git' },
-      { name: 'GitHub' },
-      { name: 'Maven' },
-      { name: 'npm' },
-      { name: 'Vite' },
-    ],
+    description: 'Herramientas utilizadas durante el desarrollo y mantenimiento.',
+    skills: [{ name: 'Git' }, { name: 'GitHub' }, { name: 'Maven' }, { name: 'npm' }, { name: 'Vite' }],
   },
 ];

@@ -15,8 +15,7 @@ export const caseStudies: CaseStudy[] = [
     summary:
       'Solución móvil desarrollada para digitalizar el canal de ventas de una panadería, permitiendo administrar pedidos, clientes, direcciones de entrega, catálogo de productos e historial de compras.',
 
-    status:
-      'Entrega, pruebas de lanzamiento y configuración en Google Play Console',
+    status: 'Entrega, pruebas de lanzamiento y configuración en Google Play Console',
 
     technologies: [
       'Flutter',
@@ -41,8 +40,7 @@ export const caseStudies: CaseStudy[] = [
     features: [
       {
         title: 'Autenticación',
-        description:
-          'Registro e inicio de sesión de usuarios mediante Supabase Auth.',
+        description: 'Registro e inicio de sesión de usuarios mediante Supabase Auth.',
       },
       {
         title: 'Catálogo de productos',
@@ -51,18 +49,15 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         title: 'Carrito y checkout',
-        description:
-          'Selección de productos y generación de pedidos para entrega a domicilio o pago contra entrega.',
+        description: 'Selección de productos y generación de pedidos para entrega a domicilio o pago contra entrega.',
       },
       {
         title: 'Historial de compras',
-        description:
-          'Consulta de órdenes anteriores y seguimiento del estado de los pedidos.',
+        description: 'Consulta de órdenes anteriores y seguimiento del estado de los pedidos.',
       },
       {
         title: 'Gestión de perfil',
-        description:
-          'Administración de datos personales y direcciones de envío.',
+        description: 'Administración de datos personales y direcciones de envío.',
       },
     ],
 
@@ -93,12 +88,7 @@ export const caseStudies: CaseStudy[] = [
         title: 'Datos y autenticación',
         description:
           'Supabase proporciona persistencia con PostgreSQL, autenticación de usuarios y almacenamiento de recursos multimedia.',
-        technologies: [
-          'Supabase',
-          'PostgreSQL',
-          'Supabase Auth',
-          'Supabase Storage',
-        ],
+        technologies: ['Supabase', 'PostgreSQL', 'Supabase Auth', 'Supabase Storage'],
       },
       {
         title: 'Infraestructura',
@@ -107,6 +97,60 @@ export const caseStudies: CaseStudy[] = [
         technologies: ['Railway', 'GitHub Actions'],
       },
     ],
+
+    architectureDiagram: {
+      layers: [
+        {
+          node: {
+            id: 'mobile-app',
+            title: 'Aplicación móvil',
+            description: 'Interfaz móvil encargada del catálogo, carrito, checkout, perfil e historial de pedidos.',
+            icon: 'smartphone',
+            technologies: ['Flutter'],
+          },
+          connector: 'REST / HTTPS',
+        },
+        {
+          node: {
+            id: 'backend-api',
+            title: 'API Backend',
+            description:
+              'API REST responsable de la lógica de negocio, procesamiento de peticiones e integración con Supabase.',
+            icon: 'server',
+            technologies: ['C#', '.NET', 'Railway'],
+          },
+          connector: 'HTTPS / Supabase',
+        },
+        {
+          node: {
+            id: 'supabase',
+            title: 'Supabase',
+            description: 'Servicios de persistencia, autenticación y almacenamiento.',
+            icon: 'layers',
+            children: [
+              {
+                id: 'postgresql',
+                title: 'PostgreSQL',
+                description: 'Usuarios, productos, pedidos y direcciones.',
+                icon: 'database',
+              },
+              {
+                id: 'supabase-auth',
+                title: 'Auth',
+                description: 'Registro, inicio de sesión y autenticación.',
+                icon: 'auth',
+              },
+              {
+                id: 'supabase-storage',
+                title: 'Storage',
+                description: 'Imágenes del catálogo y recursos multimedia.',
+                icon: 'storage',
+              },
+            ],
+          },
+        },
+      ],
+    },
 
     screenshots: [
       {

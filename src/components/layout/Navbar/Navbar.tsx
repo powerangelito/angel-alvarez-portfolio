@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Menu, X } from "lucide-react";
+import { Menu, X } from 'lucide-react';
 
 import { Container } from '../../ui/Container';
 
@@ -45,11 +45,7 @@ export function Navbar() {
               lg:hidden
             "
           >
-            {isMobileMenuOpen ? (
-                <X size={22} />
-            ) : (
-                <Menu size={22} />
-            )}
+            {isMobileMenuOpen ? <X size={22} /> : <Menu size={22} />}
           </button>
         </div>
       </Container>

@@ -1,4 +1,4 @@
-import { Badge } from "../Badge";
+import { Badge } from '../Badge';
 
 interface ExperienceCardProps {
   company: string;
@@ -8,13 +8,7 @@ interface ExperienceCardProps {
   technologies: string[];
 }
 
-export function ExperienceCard({
-  company,
-  role,
-  period,
-  description,
-  technologies,
-}: ExperienceCardProps) {
+export function ExperienceCard({ company, role, period, description, technologies }: ExperienceCardProps) {
   return (
     <article
       className="
@@ -34,13 +28,9 @@ export function ExperienceCard({
     >
       <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
         <div>
-          <h3 className="text-xl font-semibold tracking-tight text-foreground">
-            {company}
-          </h3>
+          <h3 className="text-xl font-semibold tracking-tight text-foreground">{company}</h3>
 
-          <p className="mt-1 font-medium text-blue-500">
-            {role}
-          </p>
+          <p className="mt-1 font-medium text-blue-500">{role}</p>
         </div>
 
         <span
@@ -61,15 +51,11 @@ export function ExperienceCard({
         </span>
       </div>
 
-      <p className="mt-6 max-w-3xl leading-7 text-muted-foreground">
-        {description}
-      </p>
+      <p className="mt-6 max-w-3xl leading-7 text-muted-foreground">{description}</p>
 
       <div className="mt-6 flex flex-wrap gap-2">
         {technologies.map((technology) => (
-          <Badge key={technology}>
-            {technology}
-          </Badge>
+          <Badge key={technology}>{technology}</Badge>
         ))}
       </div>
     </article>

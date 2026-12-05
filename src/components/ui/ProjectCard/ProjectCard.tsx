@@ -50,9 +50,7 @@ export function ProjectCard({
       "
     >
       <div className="flex items-start justify-between gap-4">
-        <h3 className="text-xl font-semibold tracking-tight text-foreground">
-          {title}
-        </h3>
+        <h3 className="text-xl font-semibold tracking-tight text-foreground">{title}</h3>
 
         <span
           className="
@@ -71,9 +69,7 @@ export function ProjectCard({
         </span>
       </div>
 
-      <p className="mt-4 flex-1 leading-7 text-muted-foreground">
-        {description}
-      </p>
+      <p className="mt-4 flex-1 leading-7 text-muted-foreground">{description}</p>
 
       <div className="mt-6 flex flex-wrap gap-2">
         {technologies.map((technology) => (

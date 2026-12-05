@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link } from 'react-router-dom';
 
 import { navigation } from '../../../constants/navigation';
 
@@ -22,17 +22,10 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
         transition-all
         duration-300
         lg:hidden
-        ${
-          isOpen
-            ? 'visible max-h-96 opacity-100'
-            : 'invisible max-h-0 opacity-0'
-        }
+        ${isOpen ? 'visible max-h-96 opacity-100' : 'invisible max-h-0 opacity-0'}
       `}
     >
-      <nav
-        aria-label="Navegación móvil"
-        className="mx-auto max-w-7xl px-6 py-6"
-      >
+      <nav aria-label="Navegación móvil" className="mx-auto max-w-7xl px-6 py-6">
         <ul className="flex flex-col gap-2">
           {navigation.map((item) => (
             <li key={item.href}>

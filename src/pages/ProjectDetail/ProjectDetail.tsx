@@ -44,21 +44,13 @@ export function ProjectDetail() {
           </Link>
 
           <div className="mt-10 max-w-4xl">
-            <span className="text-sm font-semibold uppercase tracking-wider text-blue-500">
-              Case Study
-            </span>
+            <span className="text-sm font-semibold uppercase tracking-wider text-blue-500">Case Study</span>
 
-            <h1 className="mt-4 text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
-              {caseStudy.title}
-            </h1>
+            <h1 className="mt-4 text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">{caseStudy.title}</h1>
 
-            <p className="mt-4 text-xl text-muted-foreground">
-              {caseStudy.subtitle}
-            </p>
+            <p className="mt-4 text-xl text-muted-foreground">{caseStudy.subtitle}</p>
 
-            <p className="mt-8 max-w-3xl leading-8 text-muted-foreground">
-              {caseStudy.summary}
-            </p>
+            <p className="mt-8 max-w-3xl leading-8 text-muted-foreground">{caseStudy.summary}</p>
 
             <div className="mt-8 flex flex-wrap gap-2">
               {caseStudy.technologies.map((technology) => (
@@ -79,9 +71,7 @@ export function ProjectDetail() {
         <Container>
           <div className="grid gap-12 lg:grid-cols-[0.7fr_1.3fr]">
             <div>
-              <p className="text-sm font-semibold uppercase tracking-wider text-blue-500">
-                El reto
-              </p>
+              <p className="text-sm font-semibold uppercase tracking-wider text-blue-500">El reto</p>
 
               <h2 className="mt-3 text-3xl font-bold">El problema</h2>
             </div>
@@ -103,15 +93,10 @@ export function ProjectDetail() {
 
           <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {caseStudy.features.map((feature) => (
-              <article
-                key={feature.title}
-                className="rounded-2xl border border-border bg-card p-6"
-              >
+              <article key={feature.title} className="rounded-2xl border border-border bg-card p-6">
                 <h3 className="font-semibold">{feature.title}</h3>
 
-                <p className="mt-3 text-sm leading-6 text-muted-foreground">
-                  {feature.description}
-                </p>
+                <p className="mt-3 text-sm leading-6 text-muted-foreground">{feature.description}</p>
               </article>
             ))}
           </div>
@@ -122,23 +107,15 @@ export function ProjectDetail() {
         <Container>
           <div className="grid gap-12 lg:grid-cols-[0.7fr_1.3fr]">
             <div>
-              <p className="text-sm font-semibold uppercase tracking-wider text-blue-500">
-                Participación
-              </p>
+              <p className="text-sm font-semibold uppercase tracking-wider text-blue-500">Participación</p>
 
               <h2 className="mt-3 text-3xl font-bold">Mi responsabilidad</h2>
             </div>
 
             <ul className="space-y-4">
               {caseStudy.responsibilities.map((responsibility) => (
-                <li
-                  key={responsibility}
-                  className="flex gap-4 leading-7 text-muted-foreground"
-                >
-                  <span
-                    aria-hidden="true"
-                    className="mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-500"
-                  />
+                <li key={responsibility} className="flex gap-4 leading-7 text-muted-foreground">
+                  <span aria-hidden="true" className="mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-500" />
 
                   {responsibility}
                 </li>
@@ -151,28 +128,19 @@ export function ProjectDetail() {
       <section className="border-y border-border bg-card/30 py-20">
         <Container>
           <div>
-            <p className="text-sm font-semibold uppercase tracking-wider text-blue-500">
-              Arquitectura
-            </p>
+            <p className="text-sm font-semibold uppercase tracking-wider text-blue-500">Arquitectura</p>
 
-            <h2 className="mt-3 text-3xl font-bold">
-              Cómo está construida la solución
-            </h2>
+            <h2 className="mt-3 text-3xl font-bold">Cómo está construida la solución</h2>
           </div>
 
-          <ArchitectureDiagram />
+          {caseStudy.architectureDiagram && <ArchitectureDiagram diagram={caseStudy.architectureDiagram} />}
 
           <div className="mt-10 grid gap-6 md:grid-cols-2">
             {caseStudy.architecture.map((item) => (
-              <article
-                key={item.title}
-                className="rounded-2xl border border-border bg-card p-6"
-              >
+              <article key={item.title} className="rounded-2xl border border-border bg-card p-6">
                 <h3 className="text-lg font-semibold">{item.title}</h3>
 
-                <p className="mt-3 leading-7 text-muted-foreground">
-                  {item.description}
-                </p>
+                <p className="mt-3 leading-7 text-muted-foreground">{item.description}</p>
 
                 <div className="mt-5 flex flex-wrap gap-2">
                   {item.technologies.map((technology) => (
@@ -188,15 +156,12 @@ export function ProjectDetail() {
       <section className="py-20">
         <Container>
           <div className="mb-12 max-w-2xl">
-            <p className="text-sm font-semibold uppercase tracking-wider text-blue-500">
-              Producto
-            </p>
+            <p className="text-sm font-semibold uppercase tracking-wider text-blue-500">Producto</p>
 
             <h2 className="mt-3 text-3xl font-bold">Experiencia visual</h2>
 
             <p className="mt-4 leading-7 text-muted-foreground">
-              Algunas de las principales interfaces desarrolladas para la
-              operación de Délice.
+              Algunas de las principales interfaces desarrolladas para la operación de Délice.
             </p>
           </div>
 
@@ -204,17 +169,12 @@ export function ProjectDetail() {
             <section className="py-20">
               <Container>
                 <div className="mb-12 max-w-2xl">
-                  <p className="text-sm font-semibold uppercase tracking-wider text-blue-500">
-                    Producto
-                  </p>
+                  <p className="text-sm font-semibold uppercase tracking-wider text-blue-500">Producto</p>
 
-                  <h2 className="mt-3 text-3xl font-bold">
-                    Experiencia visual
-                  </h2>
+                  <h2 className="mt-3 text-3xl font-bold">Experiencia visual</h2>
 
                   <p className="mt-4 leading-7 text-muted-foreground">
-                    Algunas de las principales interfaces desarrolladas para la
-                    operación de {caseStudy.title}.
+                    Algunas de las principales interfaces desarrolladas para la operación de {caseStudy.title}.
                   </p>
                 </div>
 
@@ -229,9 +189,7 @@ export function ProjectDetail() {
         <Container>
           <div className="grid gap-12 lg:grid-cols-2">
             <div>
-              <h2 className="text-2xl font-bold">
-                Infraestructura y despliegue
-              </h2>
+              <h2 className="text-2xl font-bold">Infraestructura y despliegue</h2>
 
               <ul className="mt-6 space-y-4">
                 {caseStudy.deployment.map((item) => (

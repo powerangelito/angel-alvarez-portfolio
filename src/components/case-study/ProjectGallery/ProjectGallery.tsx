@@ -1,6 +1,5 @@
-
-import { useEffect, useRef, useState } from "react";
-import { ChevronLeft, ChevronRight, X } from "lucide-react";
+import { useEffect, useRef, useState } from 'react';
+import { ChevronLeft, ChevronRight, X } from 'lucide-react';
 
 interface GalleryImage {
   src: string;
@@ -22,10 +21,7 @@ export function ProjectGallery({ images }: ProjectGalleryProps) {
   const activeImage = activeIndex !== null ? images[activeIndex] : undefined;
 
   function openLightbox(index: number) {
-    previousFocusRef.current =
-      document.activeElement instanceof HTMLElement
-        ? document.activeElement
-        : null;
+    previousFocusRef.current = document.activeElement instanceof HTMLElement ? document.activeElement : null;
 
     setActiveIndex(index);
   }
@@ -52,39 +48,35 @@ export function ProjectGallery({ images }: ProjectGalleryProps) {
     if (!isOpen) return;
 
     const previousOverflow = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
+    document.body.style.overflow = 'hidden';
 
     closeButtonRef.current?.focus();
 
     function handleKeyDown(event: KeyboardEvent) {
-      if (event.key === "Escape") {
+      if (event.key === 'Escape') {
         setActiveIndex(null);
       }
 
-      if (event.key === "ArrowLeft") {
+      if (event.key === 'ArrowLeft') {
         setActiveIndex((current) => {
           if (current === null || images.length === 0) return current;
           return (current - 1 + images.length) % images.length;
         });
       }
 
-      if (event.key === "ArrowRight") {
+      if (event.key === 'ArrowRight') {
         setActiveIndex((current) => {
           if (current === null || images.length === 0) return current;
           return (current + 1) % images.length;
         });
       }
 
-      if (event.key === "Tab") {
+      if (event.key === 'Tab') {
         const modal = closeButtonRef.current?.closest('[role="dialog"]');
 
         if (!(modal instanceof HTMLElement)) return;
 
-        const focusable = Array.from(
-          modal.querySelectorAll<HTMLButtonElement>(
-            'button:not([disabled])'
-          )
-        );
+        const focusable = Array.from(modal.querySelectorAll<HTMLButtonElement>('button:not([disabled])'));
 
         if (focusable.length === 0) return;
 
@@ -101,11 +93,11 @@ export function ProjectGallery({ images }: ProjectGalleryProps) {
       }
     }
 
-    document.addEventListener("keydown", handleKeyDown);
+    document.addEventListener('keydown', handleKeyDown);
 
     return () => {
       document.body.style.overflow = previousOverflow;
-      document.removeEventListener("keydown", handleKeyDown);
+      document.removeEventListener('keydown', handleKeyDown);
       previousFocusRef.current?.focus();
     };
   }, [isOpen, images.length]);
@@ -143,15 +135,9 @@ export function ProjectGallery({ images }: ProjectGalleryProps) {
             </button>
 
             <div className="mt-4">
-              <h3 className="font-semibold text-foreground">
-                {image.title}
-              </h3>
+              <h3 className="font-semibold text-foreground">{image.title}</h3>
 
-              {image.description && (
-                <p className="mt-1 text-sm leading-6 text-muted-foreground">
-                  {image.description}
-                </p>
-              )}
+              {image.description && <p className="mt-1 text-sm leading-6 text-muted-foreground">{image.description}</p>}
             </div>
           </article>
         ))}
@@ -214,11 +200,7 @@ export function ProjectGallery({ images }: ProjectGalleryProps) {
             <div className="text-center text-white">
               <h3 className="font-semibold">{activeImage.title}</h3>
 
-              {activeImage.description && (
-                <p className="mt-1 text-sm text-zinc-300">
-                  {activeImage.description}
-                </p>
-              )}
+              {activeImage.description && <p className="mt-1 text-sm text-zinc-300">{activeImage.description}</p>}
 
               <p className="mt-2 text-xs text-zinc-400">
                 {activeIndex! + 1} de {images.length}

@@ -1,6 +1,6 @@
-import { experience } from "@/app/config/experience";
+import { experience } from '@/app/config/experience';
 
-import { ExperienceTimelineItem } from "./ExperienceTimelineItem";
+import { ExperienceTimelineItem } from './ExperienceTimelineItem';
 
 export function ExperienceTimeline() {
   return (

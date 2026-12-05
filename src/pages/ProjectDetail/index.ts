@@ -1,1 +1,1 @@
-export { ProjectDetail } from "./ProjectDetail";
+export { ProjectDetail } from './ProjectDetail';

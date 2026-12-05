@@ -1,6 +1,6 @@
-import { motion } from "framer-motion";
+import { motion } from 'framer-motion';
 
-import { ExperienceCard } from "../../ui/ExperienceCard";
+import { ExperienceCard } from '../../ui/ExperienceCard';
 
 interface ExperienceTimelineItemProps {
   company: string;
@@ -34,7 +34,7 @@ export function ExperienceTimelineItem({
       }}
       transition={{
         duration: 0.5,
-        ease: "easeOut",
+        ease: 'easeOut',
       }}
     >
       <div

@@ -1,3 +1,5 @@
+import type { ArchitectureDiagramData } from '@/types/architecture';
+
 export interface CaseStudySection {
   title: string;
   content: string[];
@@ -26,22 +28,14 @@ export interface CaseStudy {
   title: string;
   subtitle: string;
   summary: string;
-
   status: string;
-
   technologies: string[];
-
   problems: string[];
-
   features: CaseStudyFeature[];
-
   responsibilities: string[];
-
   architecture: CaseStudyArchitectureItem[];
-
+  architectureDiagram?: ArchitectureDiagramData;
   deployment: string[];
-
   result: string[];
-
   screenshots?: CaseStudyScreenshot[];
 }

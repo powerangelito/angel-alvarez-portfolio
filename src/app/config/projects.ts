@@ -6,14 +6,7 @@ export const projects: Project[] = [
     title: 'Délice',
     description:
       'Aplicación móvil e-commerce desarrollada para una panadería, orientada a la gestión del catálogo, pedidos, clientes y entregas.',
-    technologies: [
-      'Flutter',
-      'C#',
-      '.NET',
-      'Supabase',
-      'Railway',
-      'GitHub Actions',
-    ],
+    technologies: ['Flutter', 'C#', '.NET', 'Supabase', 'Railway', 'GitHub Actions'],
     status: 'development',
     featured: true,
   },

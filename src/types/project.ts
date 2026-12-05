@@ -1,7 +1,4 @@
-export type ProjectStatus =
-  | "production"
-  | "development"
-  | "completed";
+export type ProjectStatus = 'production' | 'development' | 'completed';
 
 export interface Project {
   slug: string;
