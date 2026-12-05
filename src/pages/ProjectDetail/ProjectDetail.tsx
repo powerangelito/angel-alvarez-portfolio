@@ -153,37 +153,23 @@ export function ProjectDetail() {
         </Container>
       </section>
 
-      <section className="py-20">
-        <Container>
-          <div className="mb-12 max-w-2xl">
-            <p className="text-sm font-semibold uppercase tracking-wider text-blue-500">Producto</p>
+      {caseStudy.screenshots && caseStudy.screenshots.length > 0 && (
+        <section className="py-20">
+          <Container>
+            <div className="mb-12 max-w-2xl">
+              <p className="text-sm font-semibold uppercase tracking-wider text-blue-500">Producto</p>
 
-            <h2 className="mt-3 text-3xl font-bold">Experiencia visual</h2>
+              <h2 className="mt-3 text-3xl font-bold">Experiencia visual</h2>
 
-            <p className="mt-4 leading-7 text-muted-foreground">
-              Algunas de las principales interfaces desarrolladas para la operación de Délice.
-            </p>
-          </div>
+              <p className="mt-4 leading-7 text-muted-foreground">
+                Algunas de las principales interfaces desarrolladas para la operación de {caseStudy.title}.
+              </p>
+            </div>
 
-          {caseStudy.screenshots && caseStudy.screenshots.length > 0 && (
-            <section className="py-20">
-              <Container>
-                <div className="mb-12 max-w-2xl">
-                  <p className="text-sm font-semibold uppercase tracking-wider text-blue-500">Producto</p>
-
-                  <h2 className="mt-3 text-3xl font-bold">Experiencia visual</h2>
-
-                  <p className="mt-4 leading-7 text-muted-foreground">
-                    Algunas de las principales interfaces desarrolladas para la operación de {caseStudy.title}.
-                  </p>
-                </div>
-
-                <ProjectGallery images={caseStudy.screenshots} />
-              </Container>
-            </section>
-          )}
-        </Container>
-      </section>
+            <ProjectGallery images={caseStudy.screenshots} />
+          </Container>
+        </section>
+      )}
 
       <section className="py-20">
         <Container>

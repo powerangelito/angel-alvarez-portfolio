@@ -5,6 +5,8 @@ import { Badge } from '../Badge';
 
 import { Link } from 'react-router-dom';
 
+import { getCaseStudyBySlug } from '@/app/config/caseStudies';
+
 interface ProjectCardProps {
   slug: string;
   title: string;
@@ -30,41 +32,14 @@ export function ProjectCard({
   repositoryUrl,
   demoUrl,
 }: ProjectCardProps) {
+  const hasCaseStudy = Boolean(getCaseStudyBySlug(slug));
+
   return (
-    <article
-      className="
-        flex
-        h-full
-        flex-col
-        rounded-2xl
-        border
-        border-border
-        bg-card
-        p-6
-        transition-all
-        duration-300
-        hover:-translate-y-1
-        hover:border-blue-500/40
-        hover:shadow-lg
-        hover:shadow-blue-950/10
-      "
-    >
+    <article className="flex h-full flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-300 hover:-translate-y-1 hover:border-blue-500/40 hover:shadow-lg hover:shadow-blue-950/10">
       <div className="flex items-start justify-between gap-4">
         <h3 className="text-xl font-semibold tracking-tight text-foreground">{title}</h3>
 
-        <span
-          className="
-            shrink-0
-            rounded-full
-            border
-            border-border
-            px-3
-            py-1
-            text-xs
-            font-medium
-            text-muted-foreground
-          "
-        >
+        <span className="shrink-0 rounded-full border border-border px-3 py-1 text-xs font-medium text-muted-foreground">
           {statusLabels[status]}
         </span>
       </div>
@@ -77,25 +52,16 @@ export function ProjectCard({
         ))}
       </div>
 
-      {slug === 'delice' && (
+      {hasCaseStudy && (
         <Link
           to={`/projects/${slug}`}
-          className="
-            mt-6
-            inline-flex
-            items-center
-            gap-2
-            text-sm
-            font-semibold
-            text-blue-500
-            transition-colors
-            hover:text-blue-400
-            "
+          className="inline-flex items-center gap-2 text-sm font-medium text-blue-500 transition-colors hover:text-blue-400"
         >
           Ver caso de estudio
           <ArrowUpRight size={16} />
         </Link>
       )}
+
       {(repositoryUrl || demoUrl) && (
         <div className="mt-6 flex flex-wrap gap-4 border-t border-border pt-5">
           {repositoryUrl && (

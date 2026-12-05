@@ -193,6 +193,156 @@ export const caseStudies: CaseStudy[] = [
       'La aplicación se encuentra preparada para su etapa de lanzamiento en Google Play.',
     ],
   },
+
+  {
+    slug: 'pharmacy-system',
+
+    title: 'Sistema de Administración de Farmacia',
+
+    subtitle: 'Plataforma web para la gestión administrativa y operativa de una farmacia y consultorio médico.',
+
+    summary:
+      'Sistema empresarial desarrollado desde cero con el objetivo de centralizar la administración de consultas médicas y evolucionar hacia una solución integral para el control de inventarios, compras, ventas y operaciones entre consultorio y farmacia.',
+
+    status: 'En desarrollo',
+
+    technologies: ['React', 'TypeScript', 'Vite', 'C#', 'ASP.NET Core', 'Entity Framework Core', 'REST API'],
+
+    problems: [
+      'Necesidad de contar con un mayor control sobre las existencias de medicamentos.',
+
+      'Falta de visibilidad centralizada de las operaciones de compra y venta.',
+
+      'Necesidad de controlar los movimientos de inventario entre el consultorio médico y la farmacia.',
+
+      'Necesidad de centralizar la administración de consultas médicas.',
+
+      'Evaluar la incorporación de procesos de facturación electrónica.',
+    ],
+
+    features: [
+      {
+        title: 'Administración de consultas médicas',
+        description:
+          'Módulo inicial implementado para la administración de las consultas realizadas en el consultorio.',
+      },
+      {
+        title: 'Control de inventarios — Planeado',
+        description: 'Administración de existencias, entradas y salidas de medicamentos.',
+      },
+      {
+        title: 'Gestión de ventas — Planeado',
+        description: 'Registro de operaciones comerciales y mayor visibilidad de las ventas realizadas.',
+      },
+      {
+        title: 'Gestión de compras — Planeado',
+        description: 'Control de las adquisiciones de medicamentos y abastecimiento de inventario.',
+      },
+      {
+        title: 'Inventario entre consultorio y farmacia — Planeado',
+        description: 'Control de existencias y movimientos de medicamentos entre ambas unidades operativas.',
+      },
+      {
+        title: 'Facturación electrónica — En evaluación',
+        description: 'Evaluación de los requerimientos necesarios para incorporar procesos de facturación.',
+      },
+    ],
+
+    responsibilities: [
+      'Diseño y desarrollo de la solución desde cero.',
+
+      'Definición de la arquitectura tecnológica del sistema.',
+
+      'Desarrollo del frontend SPA utilizando React y TypeScript.',
+
+      'Desarrollo del backend mediante C# y ASP.NET Core.',
+
+      'Implementación de la capa de persistencia mediante Entity Framework Core.',
+
+      'Diseño e implementación progresiva de los módulos funcionales.',
+
+      'Definición de la infraestructura necesaria para el futuro despliegue de la aplicación.',
+    ],
+
+    architecture: [
+      {
+        title: 'Frontend SPA',
+        description:
+          'Aplicación web encargada de proporcionar las interfaces administrativas y consumir los servicios del backend.',
+        technologies: ['React', 'TypeScript', 'Vite'],
+      },
+      {
+        title: 'Backend API',
+        description:
+          'Capa responsable de implementar la lógica de negocio y proporcionar servicios para la operación del sistema.',
+        technologies: ['C#', 'ASP.NET Core', 'REST API'],
+      },
+      {
+        title: 'Capa de persistencia',
+        description: 'Capa de acceso a datos responsable del mapeo de entidades y las operaciones de persistencia.',
+        technologies: ['Entity Framework Core'],
+      },
+    ],
+
+    architectureDiagram: {
+      layers: [
+        {
+          node: {
+            id: 'pharmacy-frontend',
+            title: 'Frontend SPA',
+            description: 'Interfaz web para la administración de las operaciones del sistema.',
+            icon: 'monitor',
+            technologies: ['React', 'TypeScript', 'Vite'],
+          },
+          connector: 'REST API',
+        },
+        {
+          node: {
+            id: 'pharmacy-backend',
+            title: 'Backend API',
+            description: 'Servicios y lógica de negocio de los módulos administrativos.',
+            icon: 'server',
+            technologies: ['C#', 'ASP.NET Core'],
+          },
+          connector: 'Acceso a datos',
+        },
+        {
+          node: {
+            id: 'pharmacy-persistence',
+            title: 'Capa de persistencia',
+            description: 'Mapeo de entidades y administración del acceso a datos.',
+            icon: 'layers',
+            technologies: ['Entity Framework Core'],
+          },
+          connector: 'Persistencia',
+        },
+        {
+          node: {
+            id: 'pharmacy-database',
+            title: 'Base de datos',
+            description: 'Almacenamiento de la información operativa del sistema.',
+            icon: 'database',
+          },
+        },
+      ],
+    },
+
+    deployment: [
+      'Infraestructura tecnológica en proceso de definición y desarrollo.',
+
+      'Separación entre frontend, backend y capa de persistencia.',
+
+      'Estrategia de despliegue pendiente de definición conforme avance el desarrollo.',
+    ],
+
+    result: [
+      'Implementación del módulo inicial de administración de consultas médicas.',
+
+      'Establecimiento de una base tecnológica para el crecimiento progresivo del sistema.',
+
+      'Definición del alcance funcional para los futuros módulos de inventarios, compras y ventas.',
+    ],
+  },
 ];
 
 export function getCaseStudyBySlug(slug: string): CaseStudy | undefined {
