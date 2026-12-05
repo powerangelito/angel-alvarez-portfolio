@@ -1,4 +1,8 @@
 import type { CaseStudy } from '@/types/case-study';
+import inventarioImage from '@/assets/images/projects/delice/inventario.jpg';
+import loginImage from '@/assets/images/projects/delice/login.jpg';
+import menuImage from '@/assets/images/projects/delice/menu.jpg';
+import pedidosImage from '@/assets/images/projects/delice/pedidos.jpg';
 
 export const caseStudies: CaseStudy[] = [
   {
@@ -101,6 +105,33 @@ export const caseStudies: CaseStudy[] = [
         description:
           'La API REST desarrollada en C# / .NET se encuentra desplegada en Railway y el proyecto utiliza automatización mediante GitHub Actions.',
         technologies: ['Railway', 'GitHub Actions'],
+      },
+    ],
+
+    screenshots: [
+      {
+        src: loginImage,
+        alt: 'Pantalla de inicio de sesión de Délice',
+        title: 'Inicio de sesión',
+        description: 'Acceso de usuarios a la aplicación.',
+      },
+      {
+        src: menuImage,
+        alt: 'Menú principal de la aplicación Délice',
+        title: 'Menú',
+        description: 'Navegación principal de la aplicación.',
+      },
+      {
+        src: pedidosImage,
+        alt: 'Pantalla de pedidos de Délice',
+        title: 'Pedidos',
+        description: 'Consulta y gestión de pedidos.',
+      },
+      {
+        src: inventarioImage,
+        alt: 'Pantalla de inventario de Délice',
+        title: 'Inventario',
+        description: 'Consulta y administración del inventario.',
       },
     ],
 

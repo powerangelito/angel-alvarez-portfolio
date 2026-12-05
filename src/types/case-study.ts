@@ -14,6 +14,13 @@ export interface CaseStudyArchitectureItem {
   technologies: string[];
 }
 
+export interface CaseStudyScreenshot {
+  src: string;
+  alt: string;
+  title: string;
+  description?: string;
+}
+
 export interface CaseStudy {
   slug: string;
   title: string;
@@ -36,5 +43,5 @@ export interface CaseStudy {
 
   result: string[];
 
-  screenshots?: string[];
+  screenshots?: CaseStudyScreenshot[];
 }

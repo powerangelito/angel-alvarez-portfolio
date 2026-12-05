@@ -8,13 +8,17 @@ import {
 
 import { Badge } from "@/components/ui/Badge";
 
-function Connector() {
+interface ConnectorProps {
+  label: string;
+}
+
+function Connector({ label }: ConnectorProps) {
   return (
     <div className="flex flex-col items-center py-3">
       <div className="h-8 w-px bg-zinc-700" />
 
       <span className="my-2 text-xs font-medium uppercase tracking-wider text-zinc-500">
-        REST / HTTPS
+        {label}
       </span>
 
       <div className="h-8 w-px bg-zinc-700" />
@@ -69,7 +73,7 @@ export function ArchitectureDiagram() {
           </div>
         </article>
 
-        <Connector />
+        <Connector label="REST / HTTPS" />
 
         <article
           className="
@@ -115,7 +119,7 @@ export function ArchitectureDiagram() {
           </div>
         </article>
 
-        <Connector />
+        <Connector label="HTTPS / Supabase" />
 
         <article
           className="

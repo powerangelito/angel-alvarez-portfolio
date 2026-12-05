@@ -7,6 +7,8 @@ import { Badge } from '@/components/ui/Badge';
 
 import { ArchitectureDiagram } from '@/components/case-study/ArchitectureDiagram';
 
+import { ProjectGallery } from '@/components/case-study/ProjectGallery';
+
 export function ProjectDetail() {
   const { slug } = useParams();
 
@@ -157,7 +159,7 @@ export function ProjectDetail() {
               Cómo está construida la solución
             </h2>
           </div>
-          
+
           <ArchitectureDiagram />
 
           <div className="mt-10 grid gap-6 md:grid-cols-2">
@@ -180,6 +182,46 @@ export function ProjectDetail() {
               </article>
             ))}
           </div>
+        </Container>
+      </section>
+
+      <section className="py-20">
+        <Container>
+          <div className="mb-12 max-w-2xl">
+            <p className="text-sm font-semibold uppercase tracking-wider text-blue-500">
+              Producto
+            </p>
+
+            <h2 className="mt-3 text-3xl font-bold">Experiencia visual</h2>
+
+            <p className="mt-4 leading-7 text-muted-foreground">
+              Algunas de las principales interfaces desarrolladas para la
+              operación de Délice.
+            </p>
+          </div>
+
+          {caseStudy.screenshots && caseStudy.screenshots.length > 0 && (
+            <section className="py-20">
+              <Container>
+                <div className="mb-12 max-w-2xl">
+                  <p className="text-sm font-semibold uppercase tracking-wider text-blue-500">
+                    Producto
+                  </p>
+
+                  <h2 className="mt-3 text-3xl font-bold">
+                    Experiencia visual
+                  </h2>
+
+                  <p className="mt-4 leading-7 text-muted-foreground">
+                    Algunas de las principales interfaces desarrolladas para la
+                    operación de {caseStudy.title}.
+                  </p>
+                </div>
+
+                <ProjectGallery images={caseStudy.screenshots} />
+              </Container>
+            </section>
+          )}
         </Container>
       </section>
 
