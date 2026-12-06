@@ -1,5 +1,6 @@
 import { useEffect, useId, useRef, useState } from 'react';
 import { Check, Monitor, Moon, Sun } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 
 import { useTheme } from '@/hooks/useTheme';
 import { cn } from '@/lib/utils';
@@ -9,17 +10,17 @@ import type { Theme } from '@/types/theme';
 const themeOptions = [
   {
     value: 'light',
-    label: 'Claro',
+    labelKey: 'theme.light',
     icon: Sun,
   },
   {
     value: 'dark',
-    label: 'Oscuro',
+    labelKey: 'theme.dark',
     icon: Moon,
   },
   {
     value: 'system',
-    label: 'Sistema',
+    labelKey: 'theme.system',
     icon: Monitor,
   },
 ] as const;
@@ -31,6 +32,7 @@ const themeIcons = {
 };
 
 export function ThemeToggle() {
+  const { t } = useTranslation('common');
   const { theme, setTheme } = useTheme();
 
   const [isOpen, setIsOpen] = useState(false);
@@ -42,7 +44,7 @@ export function ThemeToggle() {
 
   const ThemeIcon = themeIcons[theme];
 
-  const selectedOption = themeOptions.find((option) => option.value === theme);
+  const selectedThemeLabel = t(`theme.${theme}`);
 
   useEffect(() => {
     if (!isOpen) return;
@@ -88,10 +90,12 @@ export function ThemeToggle() {
       <button
         ref={triggerRef}
         type="button"
-        aria-label={`Cambiar tema. Preferencia actual: ${selectedOption?.label}`}
+        aria-label={`${t('theme.change')}. ${t('theme.current', {
+          theme: selectedThemeLabel,
+        })}`}
         aria-expanded={isOpen}
         aria-controls={panelId}
-        title="Cambiar tema"
+        title={t('theme.change')}
         onClick={() => setIsOpen((current) => !current)}
         className="
           inline-flex
@@ -118,7 +122,7 @@ export function ThemeToggle() {
         id={panelId}
         hidden={!isOpen}
         role="group"
-        aria-label="Seleccionar apariencia"
+        aria-label={t('theme.select')}
         className="
           absolute
           right-0
@@ -135,9 +139,13 @@ export function ThemeToggle() {
         "
       >
         <div className="mb-2 border-b border-border px-3 py-2">
-          <p className="text-sm font-semibold text-card-foreground">Apariencia</p>
+          <p className="text-sm font-semibold text-card-foreground">
+            {t('theme.title')}
+          </p>
 
-          <p className="mt-1 text-xs text-muted-foreground">Selecciona un tema</p>
+          <p className="mt-1 text-xs text-muted-foreground">
+            {t('theme.select')}
+          </p>
         </div>
 
         {themeOptions.map((option) => {
@@ -161,7 +169,9 @@ export function ThemeToggle() {
             >
               <Icon size={18} aria-hidden="true" />
 
-              <span className="flex-1">{option.label}</span>
+              <span className="flex-1">
+                {t(option.labelKey)}
+              </span>
 
               {isSelected && <Check size={16} className="text-primary" aria-hidden="true" />}
             </button>

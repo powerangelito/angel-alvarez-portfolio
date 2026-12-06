@@ -30,6 +30,7 @@
     "change": "Cambiar tema",
     "light": "Claro",
     "dark": "Oscuro",
-    "system": "Sistema"
+    "system": "Sistema",
+    "current": "Preferencia actual: {{theme}}"
   }
 }

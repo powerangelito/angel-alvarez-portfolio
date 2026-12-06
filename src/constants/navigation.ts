@@ -1,13 +1,28 @@
-export interface NavigationItem {
-  label: string;
-  href: string;
-}
+import type { NavigationItem } from '@/types/navigation';
 
-export const navigation: NavigationItem[] = [
-  { label: 'Inicio', href: '/#home' },
-  { label: 'Sobre mí', href: '/#about' },
-  { label: 'Experiencia', href: '/#experience' },
-  { label: 'Habilidades', href: '/#skills' },
-  { label: 'Proyectos', href: '/#projects' },
-  { label: 'Contacto', href: '/#contact' },
-];
+export const navigation = [
+  {
+    labelKey: 'menu.home',
+    href: '/#home',
+  },
+  {
+    labelKey: 'menu.about',
+    href: '/#about',
+  },
+  {
+    labelKey: 'menu.experience',
+    href: '/#experience',
+  },
+  {
+    labelKey: 'menu.skills',
+    href: '/#skills',
+  },
+  {
+    labelKey: 'menu.projects',
+    href: '/#projects',
+  },
+  {
+    labelKey: 'menu.contact',
+    href: '/#contact',
+  },
+] as const satisfies readonly NavigationItem[];

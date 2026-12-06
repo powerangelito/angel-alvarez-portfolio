@@ -1,4 +1,8 @@
 {
+  "brand": {
+    "role": "Desarrollador Full Stack",
+    "goHome": "Ir al inicio"
+  },
   "menu": {
     "home": "Inicio",
     "about": "Sobre mí",

@@ -1,4 +1,8 @@
 {
+  "brand": {
+    "role": "Full Stack Developer",
+    "goHome": "Go to homepage"
+  },
   "menu": {
     "home": "Home",
     "about": "About me",

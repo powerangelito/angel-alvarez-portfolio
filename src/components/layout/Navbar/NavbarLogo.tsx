@@ -1,8 +1,11 @@
 import { Link } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 
 export function NavbarLogo() {
+  const { t } = useTranslation('navigation');
+
   return (
-    <Link to="/#home" className="flex items-center gap-3">
+    <Link to="/#home" className="flex items-center gap-3" aria-label={t('brand.goHome')}>
       <div
         className="
                 flex
@@ -22,7 +25,7 @@ export function NavbarLogo() {
       <div>
         <p className="font-bold">Angel Alvarez</p>
 
-        <span className="text-xs text-muted-foreground">Full Stack Developer</span>
+        <span className="text-xs text-muted-foreground">{t('brand.role')}</span>
       </div>
     </Link>
   );

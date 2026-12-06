@@ -1,6 +1,7 @@
 
 import { useState } from 'react';
 import { Menu, X } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 
 import { LanguageToggle } from '@/components/ui/LanguageToggle';
 
@@ -12,6 +13,7 @@ import { NavbarLogo } from './NavbarLogo';
 import { NavbarMenu } from './NavbarMenu';
 
 export function Navbar() {
+  const { t } = useTranslation('navigation');
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   function toggleMobileMenu() {
@@ -32,13 +34,13 @@ export function Navbar() {
 
           <div className="relative z-10 flex shrink-0 items-center gap-2">
             <LanguageToggle />
-            
+
             <ThemeToggle />
 
             <button
               type="button"
               onClick={toggleMobileMenu}
-              aria-label={isMobileMenuOpen ? 'Cerrar menú' : 'Abrir menú'}
+              aria-label={isMobileMenuOpen ? t('accessibility.closeMenu') : t('accessibility.openMenu')}
               aria-expanded={isMobileMenuOpen}
               aria-controls="mobile-navigation"
               className="

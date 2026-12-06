@@ -30,6 +30,7 @@
     "change": "Change theme",
     "light": "Light",
     "dark": "Dark",
-    "system": "System"
+    "system": "System",
+    "current": "Current preference: {{theme}}"
   }
 }
