@@ -11,7 +11,7 @@ export function Contact() {
     <section id="contact" className="scroll-mt-24 border-t border-border py-24">
       <Container>
         <div className="mx-auto mb-16 max-w-3xl text-center">
-          <p className="mb-4 text-sm font-semibold uppercase tracking-wider text-blue-500">Contacto</p>
+          <p className="mb-4 text-sm font-semibold uppercase tracking-wider text-primary">Contacto</p>
 
           <SectionTitle className="mb-6">{contact.title}</SectionTitle>
 

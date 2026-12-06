@@ -1,11 +1,17 @@
+
 @import "tailwindcss";
+
+/* Theme system */
+@import "./styles/dark-theme.css";
+@import "./styles/light-theme.css";
 @import "./styles/theme.css";
 
-html {
-  scroll-behavior: smooth;
-}
+/* Global styles */
+@import "./styles/globals.css";
 
-body{
-    background: var(--background);
-    color: var(--text);
-}
+/* Utilities and animations */
+@import "./styles/utilities.css";
+@import "./styles/animations.css";
+
+/* Tailwind dark variant */
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));

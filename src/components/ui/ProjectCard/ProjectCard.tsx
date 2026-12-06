@@ -35,7 +35,7 @@ export function ProjectCard({
   const hasCaseStudy = Boolean(getCaseStudyBySlug(slug));
 
   return (
-    <article className="flex h-full flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-300 hover:-translate-y-1 hover:border-blue-500/40 hover:shadow-lg hover:shadow-blue-950/10">
+    <article className="flex h-full flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-300 hover:-translate-y-1 hover:border-primary/40 hover:shadow-lg hover:shadow-primary/10">
       <div className="flex items-start justify-between gap-4">
         <h3 className="text-xl font-semibold tracking-tight text-foreground">{title}</h3>
 
@@ -55,7 +55,7 @@ export function ProjectCard({
       {hasCaseStudy && (
         <Link
           to={`/projects/${slug}`}
-          className="inline-flex items-center gap-2 text-sm font-medium text-blue-500 transition-colors hover:text-blue-400"
+          className="inline-flex items-center gap-2 text-sm font-medium text-primary transition-colors hover:text-primary-hover"
         >
           Ver caso de estudio
           <ArrowUpRight size={16} />
@@ -96,9 +96,9 @@ export function ProjectCard({
                 gap-2
                 text-sm
                 font-medium
-                text-blue-500
+                text-primary
                 transition-colors
-                hover:text-blue-400
+                hover:text-primary-hover
               "
             >
               Ver proyecto

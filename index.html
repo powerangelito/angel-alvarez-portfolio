@@ -2,20 +2,53 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
+    <meta charset="UTF-8" />
+    <script>
+        (() => {
+            const STORAGE_KEY = 'devportfolio-theme';
+            const DEFAULT_THEME = 'dark';
 
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            let theme = DEFAULT_THEME;
 
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>portfolio</title>
+            try {
+                const storedTheme = localStorage.getItem(STORAGE_KEY);
+
+                if (
+                    storedTheme === 'light' ||
+                    storedTheme === 'dark' ||
+                    storedTheme === 'system'
+                ) {
+                    theme = storedTheme;
+                }
+            } catch {
+                // Use the default theme when storage is unavailable.
+            }
+
+            const resolvedTheme =
+                theme === 'system'
+                    ? window.matchMedia('(prefers-color-scheme: dark)').matches
+                        ? 'dark'
+                        : 'light'
+                    : theme;
+
+            document.documentElement.dataset.theme = resolvedTheme;
+        })();
+    </script>
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>portfolio</title>
+
 </head>
 
 <body>
-  <div id="root"></div>
-  <script type="module" src="/src/main.tsx"></script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
 </body>
 
 </html>

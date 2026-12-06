@@ -30,7 +30,7 @@ export function ContactInfo({ channels, availability }: ContactInfoProps) {
             aria-hidden="true"
             className={cn(
               'h-2.5 w-2.5 shrink-0 rounded-full',
-              availability.available ? 'bg-emerald-500' : 'bg-zinc-500',
+              availability.available ? 'bg-success' : 'bg-muted-foreground',
             )}
           />
 

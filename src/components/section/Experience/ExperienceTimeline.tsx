@@ -12,7 +12,7 @@ export function ExperienceTimeline() {
           left-[9px]
           top-0
           w-px
-          bg-zinc-800
+          bg-border
         "
       />
 

@@ -9,7 +9,7 @@ export function Card({ children, className }: CardProps) {
   return (
     <div
       className={cn(
-        'rounded-2xl border border-zinc-800 bg-zinc-900 p-6 shadow-lg transition-all duration-300 hover:border-blue-500',
+        'rounded-2xl border border-border bg-card p-6 text-card-foreground shadow-lg transition-all duration-300 hover:border-primary',
         className,
       )}
     >

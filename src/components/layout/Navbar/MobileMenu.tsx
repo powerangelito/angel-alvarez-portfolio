@@ -10,6 +10,8 @@ interface MobileMenuProps {
 export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
   return (
     <div
+      id="mobile-navigation"
+      inert={!isOpen}
       className={`
         absolute
         left-0
@@ -17,10 +19,11 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
         w-full
         overflow-hidden
         border-b
-        border-zinc-800
-        bg-zinc-950
+        border-border
+        bg-background
         transition-all
         duration-300
+        motion-reduce:transition-none
         lg:hidden
         ${isOpen ? 'visible max-h-96 opacity-100' : 'invisible max-h-0 opacity-0'}
       `}
@@ -39,10 +42,12 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
                   py-3
                   text-base
                   font-medium
-                  text-zinc-300
+                  text-muted-foreground
                   transition-colors
-                  hover:bg-zinc-900
-                  hover:text-white
+                  hover:bg-muted
+                  hover:text-foreground
+                  focus-visible:outline-2
+                  focus-visible:outline-ring
                 "
               >
                 {item.label}

@@ -32,7 +32,7 @@ export function ArchitectureNode({ node }: ArchitectureNodeProps) {
         ${hasChildren ? 'max-w-3xl' : 'max-w-md'}
       `}
     >
-      <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-xl bg-blue-500/10 text-blue-500">
+      <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary">
         <Icon size={24} aria-hidden="true" />
       </div>
 

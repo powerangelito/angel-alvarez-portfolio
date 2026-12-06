@@ -132,12 +132,12 @@ export function ContactForm() {
           type="submit"
           className="
             inline-flex w-full items-center justify-center
-            gap-2 rounded-lg bg-blue-600 px-6 py-3
-            font-medium text-white transition-colors
-            hover:bg-blue-500
+            gap-2 rounded-lg bg-primary px-6 py-3
+            font-medium text-primary-foreground transition-colors
+            hover:bg-primary-hover
             focus-visible:outline-2
             focus-visible:outline-offset-4
-            focus-visible:outline-blue-500
+            focus-visible:outline-ring
           "
         >
           <Send size={18} aria-hidden="true" />
@@ -149,8 +149,8 @@ export function ContactForm() {
             role="status"
             className="
               flex items-start gap-3 rounded-lg
-              border border-blue-500/20 bg-blue-500/10
-              p-4 text-sm leading-6 text-blue-600 dark:text-blue-300
+              border border-primary/20 bg-primary/10
+              p-4 text-sm leading-6 text-foreground
             "
           >
             <Info size={20} aria-hidden="true" className="mt-0.5 shrink-0" />

@@ -115,12 +115,12 @@ export function ProjectGallery({ images }: ProjectGalleryProps) {
                 block w-full cursor-zoom-in overflow-hidden
                 rounded-[2rem] border border-border bg-card p-2
                 text-left shadow-lg transition-all duration-300
-                hover:-translate-y-1 hover:border-blue-500/40
+                hover:-translate-y-1 hover:border-primary/40
                 focus-visible:outline-2 focus-visible:outline-offset-4
-                focus-visible:outline-blue-500
+                focus-visible:outline-ring
               "
             >
-              <div className="overflow-hidden rounded-[1.6rem] bg-zinc-950">
+              <div className="overflow-hidden rounded-[1.6rem] bg-muted">
                 <img
                   src={image.src}
                   alt={image.alt}

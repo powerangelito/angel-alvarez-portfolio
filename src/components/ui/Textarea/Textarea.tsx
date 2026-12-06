@@ -40,7 +40,7 @@ export function Textarea({
       <label htmlFor={textareaId} className="block text-sm font-medium text-foreground">
         {label}
 
-        {required && <span className="ml-1 text-red-500">*</span>}
+        {required && <span className="ml-1 text-error">*</span>}
       </label>
 
       <textarea
@@ -53,20 +53,20 @@ export function Textarea({
         aria-describedby={describedBy || undefined}
         className={cn(
           'min-h-36 w-full resize-y rounded-lg',
-          'border border-border bg-background',
+          'border border-input bg-background',
           'px-4 py-3 text-sm leading-6 text-foreground',
           'placeholder:text-muted-foreground',
           'outline-none transition-colors',
-          'focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20',
+          'focus:border-ring focus:ring-2 focus:ring-ring/20',
           'disabled:cursor-not-allowed disabled:opacity-50',
-          error && 'border-red-500 focus:border-red-500 focus:ring-red-500/20',
+          error && 'border-error focus:border-error focus:ring-error/20',
           className,
         )}
       />
 
       <div className="flex items-start justify-between gap-4">
         {error && (
-          <p id={errorId} className="text-sm text-red-500">
+          <p id={errorId} className="text-sm text-error">
             {error}
           </p>
         )}

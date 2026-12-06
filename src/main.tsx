@@ -1,12 +1,13 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import './index.css';
-// import App from './App.tsx'
-
 import { AppRouter } from './app/router';
+import { ThemeProvider } from './app/providers/ThemeProvider';
+import './index.css';
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <AppRouter />
+    <ThemeProvider>
+      <AppRouter />
+    </ThemeProvider>
   </StrictMode>,
 );

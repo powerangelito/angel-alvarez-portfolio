@@ -24,25 +24,21 @@ export function ContactChannel({ channel }: ContactChannelProps) {
 
   const content = (
     <>
-      <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-blue-500/10 text-blue-500">
+      <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
         <Icon size={22} aria-hidden="true" />
       </div>
 
       <div className="min-w-0 flex-1">
-        <h3 className="font-medium text-foreground">
-          {channel.label}
-        </h3>
+        <h3 className="font-medium text-foreground">{channel.label}</h3>
 
-        <p className="mt-1 break-words text-sm text-muted-foreground">
-          {channel.value}
-        </p>
+        <p className="mt-1 break-words text-sm text-muted-foreground">{channel.value}</p>
       </div>
 
       {channel.href && (
         <ArrowUpRight
           size={18}
           aria-hidden="true"
-          className="shrink-0 text-muted-foreground transition-colors group-hover:text-blue-500"
+          className="shrink-0 text-muted-foreground transition-colors group-hover:text-primary"
         />
       )}
     </>
@@ -69,7 +65,7 @@ export function ContactChannel({ channel }: ContactChannelProps) {
       href={channel.href}
       target={isExternal ? '_blank' : undefined}
       rel={isExternal ? 'noopener noreferrer' : undefined}
-      className={`${className} hover:-translate-y-0.5 hover:border-blue-500/40 focus-visible:outline-2 focus-visible:outline-blue-500`}
+      className={`${className} hover:-translate-y-0.5 hover:border-primary/40 focus-visible:outline-2 focus-visible:outline-ring`}
     >
       {content}
     </a>

@@ -18,7 +18,7 @@ export function Input({ label, error, id, className, required, ...props }: Input
       <label htmlFor={inputId} className="block text-sm font-medium text-foreground">
         {label}
 
-        {required && <span className="ml-1 text-red-500">*</span>}
+        {required && <span className="ml-1 text-error">*</span>}
       </label>
 
       <input
@@ -28,19 +28,19 @@ export function Input({ label, error, id, className, required, ...props }: Input
         aria-invalid={Boolean(error)}
         aria-describedby={error ? errorId : props['aria-describedby']}
         className={cn(
-          'w-full rounded-lg border border-border',
+          'w-full rounded-lg border border-input',
           'bg-background px-4 py-3 text-sm text-foreground',
           'placeholder:text-muted-foreground',
           'outline-none transition-colors',
-          'focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20',
+          'focus:border-ring focus:ring-2 focus:ring-ring/20',
           'disabled:cursor-not-allowed disabled:opacity-50',
-          error && 'border-red-500 focus:border-red-500 focus:ring-red-500/20',
+          error && 'border-error focus:border-error focus:ring-error/20',
           className,
         )}
       />
 
       {error && (
-        <p id={errorId} className="text-sm text-red-500">
+        <p id={errorId} className="text-sm text-error">
           {error}
         </p>
       )}

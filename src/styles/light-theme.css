@@ -1,0 +1,27 @@
+
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  /* Base */
+  --background: #ffffff;
+  --surface: #f4f4f5;
+  --primary: #2563eb;
+
+  /* Typography */
+  --text: #18181b;
+  --text-secondary: #52525b;
+
+  /* Borders */
+  --border: #d4d4d8;
+  --input: #71717a;
+
+  /* Interactive */
+  --primary-foreground: #ffffff;
+  --ring: #2563eb;
+  --primary-hover: #1d4ed8;
+
+  /* Status */
+  --success: #15803d;
+  --warning: #92400e;
+  --error: #b91c1c;
+}

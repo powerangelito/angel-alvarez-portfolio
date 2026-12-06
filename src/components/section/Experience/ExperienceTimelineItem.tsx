@@ -49,8 +49,8 @@ export function ExperienceTimelineItem({
           justify-center
           rounded-full
           border-4
-          border-zinc-950
-          bg-blue-600
+          border-background
+          bg-primary
         "
       />
 

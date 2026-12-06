@@ -11,8 +11,8 @@ export function HeroImage() {
                 justify-center
                 rounded-full
                 border
-                border-zinc-800
-                bg-zinc-900
+                border-border
+                bg-card
                 text-7xl
             "
     >

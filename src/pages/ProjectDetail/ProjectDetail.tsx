@@ -44,7 +44,7 @@ export function ProjectDetail() {
           </Link>
 
           <div className="mt-10 max-w-4xl">
-            <span className="text-sm font-semibold uppercase tracking-wider text-blue-500">Case Study</span>
+            <span className="text-sm font-semibold uppercase tracking-wider text-primary">Case Study</span>
 
             <h1 className="mt-4 text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">{caseStudy.title}</h1>
 
@@ -58,7 +58,7 @@ export function ProjectDetail() {
               ))}
             </div>
 
-            <div className="mt-8 border-l-2 border-blue-500 pl-4">
+            <div className="mt-8 border-l-2 border-primary pl-4">
               <p className="text-sm text-muted-foreground">Estado actual</p>
 
               <p className="mt-1 font-medium">{caseStudy.status}</p>
@@ -71,7 +71,7 @@ export function ProjectDetail() {
         <Container>
           <div className="grid gap-12 lg:grid-cols-[0.7fr_1.3fr]">
             <div>
-              <p className="text-sm font-semibold uppercase tracking-wider text-blue-500">El reto</p>
+              <p className="text-sm font-semibold uppercase tracking-wider text-primary">El reto</p>
 
               <h2 className="mt-3 text-3xl font-bold">El problema</h2>
             </div>
@@ -107,7 +107,7 @@ export function ProjectDetail() {
         <Container>
           <div className="grid gap-12 lg:grid-cols-[0.7fr_1.3fr]">
             <div>
-              <p className="text-sm font-semibold uppercase tracking-wider text-blue-500">Participación</p>
+              <p className="text-sm font-semibold uppercase tracking-wider text-primary">Participación</p>
 
               <h2 className="mt-3 text-3xl font-bold">Mi responsabilidad</h2>
             </div>
@@ -115,7 +115,7 @@ export function ProjectDetail() {
             <ul className="space-y-4">
               {caseStudy.responsibilities.map((responsibility) => (
                 <li key={responsibility} className="flex gap-4 leading-7 text-muted-foreground">
-                  <span aria-hidden="true" className="mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-500" />
+                  <span aria-hidden="true" className="mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />
 
                   {responsibility}
                 </li>
@@ -128,7 +128,7 @@ export function ProjectDetail() {
       <section className="border-y border-border bg-card/30 py-20">
         <Container>
           <div>
-            <p className="text-sm font-semibold uppercase tracking-wider text-blue-500">Arquitectura</p>
+            <p className="text-sm font-semibold uppercase tracking-wider text-primary">Arquitectura</p>
 
             <h2 className="mt-3 text-3xl font-bold">Cómo está construida la solución</h2>
           </div>
@@ -157,7 +157,7 @@ export function ProjectDetail() {
         <section className="py-20">
           <Container>
             <div className="mb-12 max-w-2xl">
-              <p className="text-sm font-semibold uppercase tracking-wider text-blue-500">Producto</p>
+              <p className="text-sm font-semibold uppercase tracking-wider text-primary">Producto</p>
 
               <h2 className="mt-3 text-3xl font-bold">Experiencia visual</h2>
 

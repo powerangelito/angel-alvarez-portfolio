@@ -71,7 +71,7 @@ export function About() {
                     transition-all
                     duration-300
                     hover:-translate-y-1
-                    hover:border-blue-500/40
+                    hover:border-primary/40
                   "
                 >
                   <div
@@ -83,8 +83,8 @@ export function About() {
                       items-center
                       justify-center
                       rounded-xl
-                      bg-blue-500/10
-                      text-blue-500
+                      bg-primary/10
+                      text-primary
                     "
                   >
                     <Icon size={20} />

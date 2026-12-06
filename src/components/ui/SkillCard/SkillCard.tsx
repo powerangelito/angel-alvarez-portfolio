@@ -19,7 +19,7 @@ export function SkillCard({ title, description, skills }: SkillCardProps) {
         transition-all
         duration-300
         hover:-translate-y-1
-        hover:border-blue-500/40
+        hover:border-primary/40
       "
     >
       <h3 className="text-lg font-semibold text-foreground">{title}</h3>

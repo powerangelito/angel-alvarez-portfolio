@@ -1,0 +1,28 @@
+
+:root,
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Base */
+  --background: #09090b;
+  --surface: #18181b;
+  --primary: #3b82f6;
+
+  /* Typography */
+  --text: #fafafa;
+  --text-secondary: #a1a1aa;
+
+  /* Borders */
+  --border: #27272a;
+  --input: #52525b;
+
+  /* Interactive */
+  --primary-foreground: #09090b;
+  --ring: #3b82f6;
+  --primary-hover: #60a5fa;
+
+  /* Status */
+  --success: #4ade80;
+  --warning: #fbbf24;
+  --error: #f87171;
+}

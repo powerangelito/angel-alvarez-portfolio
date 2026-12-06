@@ -11,9 +11,9 @@ export function NavbarLogo() {
                 items-center
                 justify-center
                 rounded-xl
-                bg-blue-600
+                bg-primary
                 font-bold
-                text-white
+                text-primary-foreground
             "
       >
         A
@@ -22,7 +22,7 @@ export function NavbarLogo() {
       <div>
         <p className="font-bold">Angel Alvarez</p>
 
-        <span className="text-xs text-zinc-500">Full Stack Developer</span>
+        <span className="text-xs text-muted-foreground">Full Stack Developer</span>
       </div>
     </Link>
   );

@@ -1,6 +1,6 @@
 export const portfolio = {
   personal: {
-    name: 'Ángel de Jesús Álvarez Lozano',
+    name: 'Angel de Jesus Alvarez Lozano',
     title: 'Senior Full Stack Developer',
     location: 'San Luis Potosí, México',
     email: 'contacto@tu-dominio.dev',

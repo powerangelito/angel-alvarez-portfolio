@@ -20,9 +20,9 @@ export function ExperienceCard({ company, role, period, description, technologie
         transition-all
         duration-300
         hover:-translate-y-1
-        hover:border-blue-500/40
+        hover:border-primary/40
         hover:shadow-lg
-        hover:shadow-blue-950/10
+        hover:shadow-primary/10
         sm:p-7
       "
     >
@@ -30,7 +30,7 @@ export function ExperienceCard({ company, role, period, description, technologie
         <div>
           <h3 className="text-xl font-semibold tracking-tight text-foreground">{company}</h3>
 
-          <p className="mt-1 font-medium text-blue-500">{role}</p>
+          <p className="mt-1 font-medium text-primary">{role}</p>
         </div>
 
         <span
@@ -39,7 +39,7 @@ export function ExperienceCard({ company, role, period, description, technologie
             rounded-full
             border
             border-border
-            bg-zinc-900/50
+            bg-muted/50
             px-3
             py-1
             text-xs
