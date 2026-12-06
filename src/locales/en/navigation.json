@@ -1,0 +1,19 @@
+{
+  "menu": {
+    "home": "Home",
+    "about": "About me",
+    "experience": "Experience",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "accessibility": {
+    "mainNavigation": "Main navigation",
+    "mobileNavigation": "Mobile navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "footer": {
+    "rightsReserved": "All rights reserved."
+  }
+}

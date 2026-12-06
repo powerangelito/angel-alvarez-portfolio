@@ -1,13 +1,20 @@
 import i18n from 'i18next';
-import LanguageDetector from 'i18next-browser-languagedetector';
 import { initReactI18next } from 'react-i18next';
 
-import { DEFAULT_LANGUAGE, DEFAULT_NAMESPACE, LANGUAGE_STORAGE_KEY, SUPPORTED_LANGUAGES } from './config';
+import { DEFAULT_LANGUAGE, DEFAULT_NAMESPACE, SUPPORTED_LANGUAGES } from './config';
 
-import { resources } from './resources';
+import languageDetector, { LANGUAGE_DETECTOR_NAME } from './detector';
+
+import { namespaces, resources } from './resources';
+
+import { applyDocumentLanguage, resolveLanguage } from '@/utils/language';
+
+i18n.on('languageChanged', (language) => {
+  applyDocumentLanguage(resolveLanguage(language));
+});
 
 export const i18nReady = i18n
-  .use(LanguageDetector)
+  .use(languageDetector)
   .use(initReactI18next)
   .init({
     resources,
@@ -18,16 +25,17 @@ export const i18nReady = i18n
 
     defaultNS: DEFAULT_NAMESPACE,
 
-    ns: [DEFAULT_NAMESPACE],
+    ns: namespaces,
+
+    returnNull: false,
 
     load: 'languageOnly',
 
     debug: false,
 
     detection: {
-      order: ['localStorage', 'navigator'],
-      caches: ['localStorage'],
-      lookupLocalStorage: LANGUAGE_STORAGE_KEY,
+      order: [LANGUAGE_DETECTOR_NAME],
+      caches: [LANGUAGE_DETECTOR_NAME],
     },
 
     interpolation: {
@@ -37,6 +45,9 @@ export const i18nReady = i18n
     react: {
       useSuspense: false,
     },
+  })
+  .then(() => {
+    applyDocumentLanguage(resolveLanguage(i18n.resolvedLanguage ?? i18n.language));
   });
 
 export default i18n;

@@ -15,7 +15,7 @@ export function Hero() {
           description={portfolio.hero.description}
         />
 
-        <HeroBadges />
+        <HeroBadges technologies={portfolio.technologies} />
 
         <HeroActions />
 

@@ -9,13 +9,16 @@ export const portfolio = {
   hero: {
     greeting: '👋 Hola, soy',
     description:
-      'Desarrollador Full Stack con más de 10 años de experiencia construyendo soluciones empresariales utilizando Java, Spring Boot, ASP.NET Core, React y Flutter.',
+      'Desarrollador Full Stack con más de 10 años de experiencia construyendo soluciones empresariales utilizando Java, Spring Boot, ASP.NET Core, PHP, Laravel, CodeIgniter, React y Flutter.',
   },
 
   technologies: [
     'Java',
     'Spring Boot',
     'ASP.NET Core',
+    'PHP',
+    'Laravel',
+    'CodeIgniter',
     'React',
     'Flutter',
     'PostgreSQL',
@@ -26,8 +29,8 @@ export const portfolio = {
   ],
 
   social: {
-    github: '',
-    linkedin: '',
-    email: '',
+    github: 'https://github.com/powerangelito',
+    linkedin: 'https://linkedin.com/in/angeldejesusalvarezlozano',
+    email: 'angel.alvarez.lozano@outlook.com',
   },
 };

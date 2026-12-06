@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "i18n:validate": "node scripts/validate-translations.mjs",
+    "prebuild": "npm run i18n:validate"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",
