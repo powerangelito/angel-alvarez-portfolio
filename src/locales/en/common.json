@@ -20,7 +20,9 @@
     "select": "Select a language",
     "change": "Change language",
     "spanish": "Spanish",
-    "english": "English"
+    "english": "English",
+    "current": "Current language: {{language}}",
+    "changeError": "Unable to change the language. Please try again."
   },
   "theme": {
     "title": "Appearance",

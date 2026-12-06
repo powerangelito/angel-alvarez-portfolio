@@ -2,6 +2,8 @@
 import { useState } from 'react';
 import { Menu, X } from 'lucide-react';
 
+import { LanguageToggle } from '@/components/ui/LanguageToggle';
+
 import { Container } from '../../ui/Container';
 import { ThemeToggle } from '../../ui/ThemeToggle';
 
@@ -29,6 +31,8 @@ export function Navbar() {
           <NavbarMenu />
 
           <div className="relative z-10 flex shrink-0 items-center gap-2">
+            <LanguageToggle />
+            
             <ThemeToggle />
 
             <button
@@ -59,10 +63,7 @@ export function Navbar() {
         </div>
       </Container>
 
-      <MobileMenu
-        isOpen={isMobileMenuOpen}
-        onClose={closeMobileMenu}
-      />
+      <MobileMenu isOpen={isMobileMenuOpen} onClose={closeMobileMenu} />
     </header>
   );
 }
