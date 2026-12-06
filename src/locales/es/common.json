@@ -1,0 +1,33 @@
+{
+  "actions": {
+    "close": "Cerrar",
+    "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "download": "Descargar",
+    "viewMore": "Ver más",
+    "goBack": "Regresar",
+    "retry": "Reintentar"
+  },
+  "status": {
+    "loading": "Cargando...",
+    "error": "Ha ocurrido un error",
+    "comingSoon": "Próximamente",
+    "available": "Disponible",
+    "unavailable": "No disponible"
+  },
+  "language": {
+    "title": "Idioma",
+    "select": "Selecciona un idioma",
+    "change": "Cambiar idioma",
+    "spanish": "Español",
+    "english": "Inglés"
+  },
+  "theme": {
+    "title": "Apariencia",
+    "select": "Selecciona un tema",
+    "change": "Cambiar tema",
+    "light": "Claro",
+    "dark": "Oscuro",
+    "system": "Sistema"
+  }
+}
