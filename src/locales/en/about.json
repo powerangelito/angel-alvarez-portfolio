@@ -1,0 +1,26 @@
+{
+  "title": "About me",
+  "biography": {
+    "introduction": "I am a Full Stack Developer with over 10 years of experience building and maintaining software solutions for a variety of enterprise environments.",
+    "experience": "My experience focuses primarily on backend development with technologies such as Java, C#, and PHP, as well as using React and Flutter to build web interfaces and mobile applications.",
+    "development": "I have contributed to both building products from scratch and evolving existing systems, including technology migrations, service integration, databases, deployments, and production application maintenance."
+  },
+  "highlights": {
+    "backend": {
+      "title": "Backend & APIs",
+      "description": "Developing services and APIs with Java, C#, and PHP, focusing on maintainable and scalable solutions."
+    },
+    "fullstack": {
+      "title": "Full Stack",
+      "description": "Experience building complete applications, integrating frontend, backend, databases, and deployment."
+    },
+    "data": {
+      "title": "Data & Integration",
+      "description": "Working with relational and NoSQL databases, system integrations, and data processing."
+    },
+    "modernization": {
+      "title": "Modernization",
+      "description": "Contributing to technology migrations, upgrading existing applications, and improving software architectures."
+    }
+  }
+}

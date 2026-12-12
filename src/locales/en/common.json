@@ -32,5 +32,12 @@
     "dark": "Dark",
     "system": "System",
     "current": "Current preference: {{theme}}"
+  },
+  "profile": {
+    "role": "Full Stack Developer",
+    "seniorRole": "Senior Full Stack Developer"
+  },
+  "brand": {
+    "goHome": "Go to homepage"
   }
 }

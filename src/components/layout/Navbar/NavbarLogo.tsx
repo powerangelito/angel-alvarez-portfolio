@@ -2,10 +2,10 @@ import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 
 export function NavbarLogo() {
-  const { t } = useTranslation('navigation');
+  const { t } = useTranslation(['navigation', 'common']);
 
   return (
-    <Link to="/#home" className="flex items-center gap-3" aria-label={t('brand.goHome')}>
+    <Link to="/#home" className="flex items-center gap-3" aria-label={t('navigation:brand.goHome')}>
       <div
         className="
                 flex
@@ -25,7 +25,7 @@ export function NavbarLogo() {
       <div>
         <p className="font-bold">Angel Alvarez</p>
 
-        <span className="text-xs text-muted-foreground">{t('brand.role')}</span>
+        <span className="text-xs text-muted-foreground">{t('common:profile.role')}</span>
       </div>
     </Link>
   );

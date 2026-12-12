@@ -1,0 +1,12 @@
+{
+  "greeting": "👋 Hola, soy",
+  "description": "Desarrollador Full Stack con más de 10 años de experiencia construyendo soluciones empresariales utilizando Java, Spring Boot, ASP.NET Core, PHP, Laravel, CodeIgniter, React y Flutter.",
+  "resume": {
+    "download": "Descargar CV",
+    "title": "Currículum profesional",
+    "select": "Selecciona una especialidad."
+  },
+  "accessibility": {
+    "profileImage": "Fotografía de perfil de {{name}}"
+  }
+}

@@ -1,13 +1,14 @@
 interface HeroContentProps {
+  greeting: string;
   name: string;
   title: string;
   description: string;
 }
 
-export function HeroContent({ name, title, description }: HeroContentProps) {
+export function HeroContent({ greeting, name, title, description }: HeroContentProps) {
   return (
     <>
-      <p className="text-primary mb-4 text-lg">👋 Hola, soy</p>
+      <p className="text-primary mb-4 text-lg">{greeting}</p>
 
       <h1 className="text-5xl font-black leading-tight lg:text-7xl">{name}</h1>
 

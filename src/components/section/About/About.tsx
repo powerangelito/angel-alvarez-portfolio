@@ -1,57 +1,55 @@
 import { Code2, Database, Layers3, ServerCog } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 
 import { Container } from '../../ui/Container';
 import { SectionTitle } from '../../ui/SectionTitle';
 
+import type { TranslationResources } from '@/app/i18n/resources';
+
+type HighlightKey = keyof TranslationResources['about']['highlights'];
+
 const highlights = [
   {
+    id: 'backend',
     icon: ServerCog,
-    title: 'Backend y APIs',
-    description:
-      'Desarrollo de servicios y APIs con Java, C#, PHP y Python, buscando soluciones mantenibles y escalables.',
   },
   {
+    id: 'fullstack',
     icon: Layers3,
-    title: 'Full Stack',
-    description:
-      'Experiencia construyendo aplicaciones completas, integrando frontend, backend, bases de datos y despliegue.',
   },
   {
+    id: 'data',
     icon: Database,
-    title: 'Datos e integración',
-    description:
-      'Trabajo con bases de datos relacionales y NoSQL, integraciones entre sistemas y procesamiento de información.',
   },
   {
+    id: 'modernization',
     icon: Code2,
-    title: 'Modernización',
-    description:
-      'Participación en migraciones tecnológicas, actualización de aplicaciones existentes y mejora de arquitecturas.',
   },
-];
+] as const satisfies readonly {
+  id: HighlightKey;
+  icon: typeof ServerCog;
+}[];
 
 export function About() {
+  const { t } = useTranslation('about');
+
   return (
     <section id="about" className="py-24">
       <Container>
-        <SectionTitle>Sobre mí</SectionTitle>
+        <SectionTitle>{t('title')}</SectionTitle>
 
         <div className="grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:items-start">
           <div>
             <p className="text-lg leading-8 text-muted-foreground">
-              Soy desarrollador Full Stack con más de 10 años de experiencia construyendo y manteniendo soluciones de
-              software para distintos entornos empresariales.
+              {t('biography.introduction')}
             </p>
 
             <p className="mt-6 leading-7 text-muted-foreground">
-              Mi experiencia se concentra principalmente en el desarrollo backend con tecnologías como Java, C#, PHP y
-              Python, además de trabajar con React y Flutter para construir interfaces web y aplicaciones móviles.
+              {t('biography.experience')}
             </p>
 
             <p className="mt-6 leading-7 text-muted-foreground">
-              He participado tanto en el desarrollo de productos desde cero como en la evolución de sistemas existentes,
-              incluyendo migraciones tecnológicas, integración de servicios, bases de datos, despliegues y mantenimiento
-              de aplicaciones en producción.
+              {t('biography.development')}
             </p>
           </div>
 
@@ -61,7 +59,7 @@ export function About() {
 
               return (
                 <article
-                  key={item.title}
+                  key={item.id}
                   className="
                     rounded-2xl
                     border
@@ -87,12 +85,16 @@ export function About() {
                       text-primary
                     "
                   >
-                    <Icon size={20} />
+                    <Icon size={20} aria-hidden="true" />
                   </div>
 
-                  <h3 className="font-semibold text-foreground">{item.title}</h3>
+                  <h3 className="font-semibold text-foreground">
+                    {t(`highlights.${item.id}.title`)}
+                  </h3>
 
-                  <p className="mt-2 text-sm leading-6 text-muted-foreground">{item.description}</p>
+                  <p className="mt-2 text-sm leading-6 text-muted-foreground">
+                    {t(`highlights.${item.id}.description`)}
+                  </p>
                 </article>
               );
             })}

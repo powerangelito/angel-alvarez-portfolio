@@ -1,0 +1,12 @@
+{
+  "greeting": "👋 Hi, I'm",
+  "description": "Full Stack Developer with over 10 years of experience building enterprise solutions using Java, Spring Boot, ASP.NET Core, PHP, Laravel, CodeIgniter, React, and Flutter.",
+  "resume": {
+    "download": "Download resume",
+    "title": "Professional résumé",
+    "select": "Select a specialization."
+  },
+  "accessibility": {
+    "profileImage": "Profile picture of {{name}}"
+  }
+}

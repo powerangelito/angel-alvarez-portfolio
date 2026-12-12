@@ -1,12 +1,11 @@
 import { useEffect, useId, useRef, useState } from 'react';
-
 import { ChevronDown, Download } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 
 import { cn } from '@/lib/utils';
+import { getResumesByLanguage } from '@/app/config/resumes';
 
 import type { ResumeLanguage } from '@/types/resume';
-
-import { getResumesByLanguage } from '@/app/config/resumes';
 
 import { ResumeOption } from './ResumeOption';
 
@@ -16,6 +15,8 @@ interface ResumeDownloadProps {
 }
 
 export function ResumeDownload({ language = 'es', className }: ResumeDownloadProps) {
+  const { t } = useTranslation('hero');
+
   const [isOpen, setIsOpen] = useState(false);
 
   const containerRef = useRef<HTMLDivElement>(null);
@@ -42,12 +43,10 @@ export function ResumeDownload({ language = 'es', className }: ResumeDownloadPro
     }
 
     document.addEventListener('pointerdown', handlePointerDown);
-
     document.addEventListener('keydown', handleKeyDown);
 
     return () => {
       document.removeEventListener('pointerdown', handlePointerDown);
-
       document.removeEventListener('keydown', handleKeyDown);
     };
   }, [isOpen]);
@@ -85,7 +84,9 @@ export function ResumeDownload({ language = 'es', className }: ResumeDownloadPro
         "
       >
         <Download size={18} aria-hidden="true" />
-        Descargar CV
+
+        {t('resume.download')}
+
         <ChevronDown
           size={16}
           aria-hidden="true"
@@ -105,9 +106,9 @@ export function ResumeDownload({ language = 'es', className }: ResumeDownloadPro
         "
       >
         <div className="border-b border-border px-3 py-3">
-          <p className="text-sm font-semibold text-foreground">Currículum profesional</p>
+          <p className="text-sm font-semibold text-foreground">{t('resume.title')}</p>
 
-          <p className="mt-1 text-xs text-muted-foreground">Selecciona una especialidad.</p>
+          <p className="mt-1 text-xs text-muted-foreground">{t('resume.select')}</p>
         </div>
 
         <div className="mt-2 space-y-1">
